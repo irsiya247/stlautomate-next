@@ -50,7 +50,7 @@ export default function Home() {
       <div className="relative z-10 pt-32">
         <section className="mx-auto max-w-6xl px-6 pb-20 pt-8 md:pb-28">
           <div className="max-w-4xl">
-            <p className="text-[11px] uppercase tracking-[0.35em] text-sky-400">STL Automate · St. Louis, Missouri</p>
+            <p className="text-[11px] uppercase tracking-[0.35em] text-sky-400">STL Automate � St. Louis, Missouri</p>
             <h1 className="mt-6 text-5xl font-extrabold leading-[1.02] tracking-tight md:text-8xl">
               FIX. BUILD. <span className="text-sky-400">GROW.</span>
             </h1>
@@ -76,6 +76,21 @@ export default function Home() {
               <span className="mt-7 inline-block text-sm font-semibold text-sky-400 transition-transform group-hover:translate-x-1">Explore {lane.label.toLowerCase()}</span>
             </a>
           ))}
+        </section>
+
+        <section className="mx-auto max-w-6xl px-6 pb-24">
+          <div className="grid gap-8 rounded-2xl border border-sky-400/30 bg-sky-400/[0.06] p-7 md:grid-cols-[1fr_auto] md:items-center">
+            <div className="max-w-3xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-sky-400">Free working session</p>
+              <h2 className="mt-4 text-2xl font-bold leading-tight md:text-3xl">Free, in-person AI session for St. Louis small businesses.</h2>
+              <p className="mt-4 text-sm leading-relaxed text-slate-300">Bring one task your team does every week. We'll build and test a simpler way to do it together, then show your team how to use it on its own. No technical background needed.</p>
+              <p className="mt-3 text-sm leading-relaxed text-slate-400">For example, turn job notes into estimates or keep track of customer callbacks.</p>
+              <p className="mt-3 text-sm leading-relaxed text-slate-500">Email one sentence about the weekly task. Please do not include customer records or credentials.</p>
+            </div>
+            <a href="mailto:contact@stlautomate.com?subject=St.%20Louis%20AI%20working%20session&amp;body=Please%20describe%20the%20weekly%20task%20in%20one%20sentence.%20Do%20not%20include%20customer%20records%20or%20credentials." className="inline-block rounded-full bg-sky-600 px-6 py-3 text-center font-semibold text-white transition-colors hover:bg-sky-500">
+              Request a free session
+            </a>
+          </div>
         </section>
 
         <section className="border-y border-slate-800/80 bg-slate-950/60">
@@ -130,3 +145,4 @@ export default function Home() {
     </main>
   );
 }
+
