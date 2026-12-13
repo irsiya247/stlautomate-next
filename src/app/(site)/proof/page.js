@@ -104,10 +104,10 @@ export default function ProofPage() {
             Have a workflow that needs <span className="text-sky-400">proof, not promises?</span>
           </h2>
           <p className="text-slate-400 text-lg mb-8 max-w-2xl mx-auto">
-            Book a free 15-minute call. We&apos;ll map the workflow, the likely fix, and the next step before you spend money.
+            If leads or call details aren&apos;t making it to your CRM, see what a focused repair includes. One workflow, starting at $750.
           </p>
-          <a href="/intake" className="bg-sky-600 text-white px-8 py-4 rounded-full font-semibold text-lg inline-block hover:bg-sky-500 transition-colors">
-            Book a Free Call
+          <a href="/services/automation-repair" className="bg-sky-600 text-white px-8 py-4 rounded-full font-semibold text-lg inline-block hover:bg-sky-500 transition-colors">
+            See the Automation Fix Sprint
           </a>
         </section>
 
