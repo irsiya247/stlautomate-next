@@ -18,8 +18,8 @@ export default function Header() {
 
   return (
     <header className="fixed left-0 right-0 top-0 z-50 bg-[#030712]/90 backdrop-blur-sm">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
-        <Link href="/" className="text-lg font-bold tracking-tight text-white">STL <span className="text-sky-400">Automate</span></Link>
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-3 min-[375px]:px-6">
+        <Link href="/" className="text-base min-[375px]:text-lg font-bold tracking-tight text-white">STL <span className="text-sky-400">Automate</span></Link>
         <nav className="hidden items-center gap-5 text-sm lg:flex" aria-label="Main navigation">
           {links.map(({ href, label }) => (
             <Link key={href} href={href} className={pathname === href ? "text-white transition-colors hover:text-white" : "text-slate-400 transition-colors hover:text-white"}>
@@ -27,8 +27,8 @@ export default function Header() {
             </Link>
           ))}
         </nav>
-        <div className="flex items-center gap-3">
-          <TrackedLink href="/start-project" placement="header" className="rounded-full bg-sky-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-sky-500">
+        <div className="flex items-center gap-2 min-[375px]:gap-3">
+          <TrackedLink href="/start-project" placement="header" className="rounded-full bg-sky-600 px-3 py-2 text-xs min-[375px]:px-4 min-[375px]:text-sm font-semibold text-white transition-colors hover:bg-sky-500">
             Start a Project
           </TrackedLink>
           <button className="flex h-8 w-8 flex-col items-center justify-center gap-1.5 lg:hidden" onClick={() => setOpen(!open)} aria-label="Toggle menu" aria-expanded={open}>
