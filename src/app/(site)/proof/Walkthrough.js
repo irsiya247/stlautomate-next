@@ -111,7 +111,6 @@ export default function Walkthrough() {
   const story = useSyncExternalStore(listen, currentStory, defaultStory);
   return (
     <section aria-label="Interactive walkthroughs" className={s.theater}>
-      {stories.map(({ id }) => <span key={id} className={s.target} id={id} />)}
       <nav aria-label="Choose a walkthrough" className={s.choices}>
         {stories.map(({ id, icon, label }) => (
           <a key={id} href={"#" + id} aria-current={story.id === id ? "location" : undefined}>

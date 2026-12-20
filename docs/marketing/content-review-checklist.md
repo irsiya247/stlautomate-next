@@ -54,3 +54,18 @@ Use this checklist for every website page, LinkedIn/social post, proposal, case 
 **Logo/mark rights evidence (or “not used”):** Not used.
 
 **Reviewer/date:** Implementation content review / 2026-10-05.
+
+## Adding a project result
+
+1. Start with a finished outcome and its original evidence. Keep the private record, who checked it, the date and permission for any quotation or attribution outside this public repository.
+2. Identify who observed the result. Separate client feedback, internal validation and simulated tests. Keep demonstration records fictional. Give each measure a unit and scope. For comparisons, record the baseline, period, sample size and method. Omit unsupported savings or claims about all clients.
+3. Add the approved public wording and a readable source to `src/app/(site)/_work/results.mjs`. Use a stable ID. Connect the relevant example through `evidenceId` in `catalog.mjs`. Feature only a documented client engagement on the homepage. Keep the same project attribution, score, review date and exact quotation wherever shown.
+4. For test results, list the inputs, observed outputs, test date and simulated dependencies. Link to the exact public test revision. Recheck the result if the tested behavior changes.
+5. Run `node --test`. Check the homepage, project results, related examples and sources on mobile and desktop. Verify the scope labels and keyboard path. Obtain independent review and release approval for the exact revision, then check the public links again. Remove or correct claims when their evidence or permissions change.
+
+## Project results content check, December 20, 2026
+
+- The homepage and project pages show the June 2026 Upwork rating for one completed Phone Receptionist engagement. The excerpt and four call fields match the full published client review.
+- The Agent Floor result uses the active HubSpot wording for one internal update. The existing n8n inventory includes drafts, tests and inactive versions. Neither is a count of client deployments.
+- Three intake checks used fictional requests and a simulated destination. The source link identifies the test code. No live delivery, savings or conversion rate is claimed.
+- No new logos, partner claims or customer records appear in this update.

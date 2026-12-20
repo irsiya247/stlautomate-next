@@ -1,3 +1,4 @@
+import { FeaturedResult } from "./_work/Results";
 import TrackedLink from "../components/TrackedLink";
 import { socialImages, withSocialPreview } from "../social-preview.mjs";
 
@@ -33,12 +34,6 @@ const lanes = [
   },
 ];
 
-const proof = [
-  { label: "Workflow repair", detail: "n8n, GoHighLevel, APIs, webhooks, and lead routing" },
-  { label: "Voice intake", detail: "Retell-connected post-call processing and CRM handoff work" },
-  { label: "Built in St. Louis", detail: "A practical delivery partner for small businesses" },
-];
-
 export default function Home() {
   return (
     <main className="relative min-h-screen overflow-hidden bg-[#030712] text-white">
@@ -48,9 +43,9 @@ export default function Home() {
       <div className="pointer-events-none absolute left-1/2 top-[-260px] h-[700px] w-[700px] -translate-x-1/2 rounded-full bg-sky-500/10 blur-[160px]" />
 
       <div className="relative z-10 pt-32">
-        <section className="mx-auto max-w-6xl px-6 pb-20 pt-8 md:pb-28">
+        <section className="mx-auto max-w-6xl px-6 pb-14 pt-8 md:pb-16">
           <div className="max-w-4xl">
-            <p className="text-[11px] uppercase tracking-[0.35em] text-sky-400">STL Automate � St. Louis, Missouri</p>
+            <p className="text-[11px] uppercase tracking-[0.35em] text-sky-400">STL Automate · St. Louis, Missouri</p>
             <h1 className="mt-6 text-5xl font-extrabold leading-[1.02] tracking-tight md:text-8xl">
               FIX. BUILD. <span className="text-sky-400">GROW.</span>
             </h1>
@@ -67,7 +62,9 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="mx-auto grid max-w-6xl gap-5 px-6 pb-24 md:grid-cols-3">
+        <FeaturedResult />
+
+        <section className="mx-auto grid max-w-6xl gap-5 px-6 py-20 md:grid-cols-3">
           {lanes.map((lane) => (
             <a key={lane.label} href={lane.href} className="group rounded-2xl border border-slate-800 bg-slate-900/45 p-7 transition-colors hover:border-sky-500/60 hover:bg-slate-900/75">
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-sky-400">{lane.label}</p>
@@ -83,7 +80,7 @@ export default function Home() {
             <div className="max-w-3xl">
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-sky-400">Free working session</p>
               <h2 className="mt-4 text-2xl font-bold leading-tight md:text-3xl">Free, in-person AI session for St. Louis small businesses.</h2>
-              <p className="mt-4 text-sm leading-relaxed text-slate-300">Bring one task your team does every week. We'll build and test a simpler way to do it together, then show your team how to use it on its own. No technical background needed.</p>
+              <p className="mt-4 text-sm leading-relaxed text-slate-300">Bring one task your team does every week. We&apos;ll build and test a simpler way to do it together, then show your team how to use it on its own. No technical background needed.</p>
               <p className="mt-3 text-sm leading-relaxed text-slate-400">For example, turn job notes into estimates or keep track of customer callbacks.</p>
               <p className="mt-3 text-sm leading-relaxed text-slate-500">Email one sentence about the weekly task. Please do not include customer records or credentials.</p>
             </div>
@@ -93,18 +90,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="border-y border-slate-800/80 bg-slate-950/60">
-          <div className="mx-auto grid max-w-6xl gap-8 px-6 py-16 md:grid-cols-3">
-            {proof.map((item) => (
-              <div key={item.label}>
-                <p className="text-sm font-semibold text-white">{item.label}</p>
-                <p className="mt-2 text-sm leading-relaxed text-slate-500">{item.detail}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="mx-auto max-w-6xl px-6 py-16">
+        <section className="mx-auto max-w-6xl border-t border-slate-800 px-6 pt-16">
           <p className="text-[11px] uppercase tracking-[0.35em] text-sky-400">Existing capabilities</p>
           <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-400">
             <a href="/services/custom-automation" className="hover:text-white">Custom automation</a>

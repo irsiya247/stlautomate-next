@@ -22,9 +22,10 @@ function Example({ item }) {
             </div>
           ))}
         </dl>
-        {(item.tour || item.source || item.n8n) && (
+        {(item.tour || item.evidenceId || item.source || item.n8n) && (
           <div className={s.references}>
             {item.tour && <a href={"/proof#" + item.tour} className={s.link}>Try the walkthrough <Mark name="right" size={16} /></a>}
+            {item.evidenceId && <a href={"/proof#" + item.evidenceId} className={s.link}>View project result <Mark name="right" size={16} /></a>}
             {item.source && <a href={item.source[0]} className={s.link}>{item.source[1]} <Mark name="right" size={16} /></a>}
             {item.n8n && <span>n8n workflow</span>}
           </div>

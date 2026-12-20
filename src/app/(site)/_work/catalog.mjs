@@ -5,7 +5,7 @@ export const groups = [
     id: "calls", title: "Calls & scheduling",
     entries: [
       {
-        name: "Phone Receptionist call records", kind: "Client project", n8n: true, tour: "call-records",
+        name: "Phone Receptionist call records", evidenceId: "client-review", kind: "Client project", n8n: true, tour: "call-records",
         input: "A caller needs heating service and asks for a callback before noon.",
         action: "Carry the summary, duration, sentiment and recording reference from the phone system to the customer record.",
         result: "The dispatcher can see the callback request and trace it to the original call.",
@@ -47,7 +47,7 @@ export const groups = [
     id: "intake", title: "Intake & follow-up",
     entries: [
       {
-        name: "Website inquiry routing", kind: "Internal workflow", n8n: true,
+        name: "Website inquiry routing", evidenceId: "intake-tests", kind: "Internal workflow", n8n: true,
         input: "A visitor asks for an automation repair through a campaign link.",
         action: "Keep the campaign source with the inquiry, prepare a CRM record and notify the team.",
         result: "A reviewer can see the original request and where it came from before replying.",
@@ -130,7 +130,7 @@ export const groups = [
     id: "decisions", title: "Approvals & evidence",
     entries: [
       {
-        name: "Agent Floor decision history", kind: "Prototype", tour: "approvals",
+        name: "Agent Floor decision history", evidenceId: "agent-floor-result", kind: "Prototype", tour: "approvals",
         input: "A sales assistant wants to move a deal from New to Qualified.",
         action: "Show the exact request, collect a decision and compare the reported outcome with a separate observation.",
         result: "If the values disagree, the reviewer sees the conflict and can inspect the evidence before retrying.",
